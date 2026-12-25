@@ -9,6 +9,10 @@ on:
       - "config.yml"
       - "generator/**"
 
+concurrency:
+  group: generate-profile          # one regeneration at a time; a scheduled run never races a push-triggered one
+  cancel-in-progress: false
+
 jobs:
   generate:
     name: Generate profile assets from my GitHub data
@@ -39,5 +43,6 @@ jobs:
           git add assets/generated/
           if ! git diff --staged --quiet; then
             git commit -m "chore: update profile SVGs [skip ci]"
+            git pull --rebase origin main     # a run that landed while we worked must not block us
             git push
           fi
