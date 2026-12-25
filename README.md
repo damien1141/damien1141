@@ -31,3 +31,12 @@
     <img src="./assets/generated/projects-constellation.svg" width="850" alt="Featured projects">
   </picture>
 </div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/generated/terminal-mobile.svg">
+    <img src="./assets/generated/terminal.svg" width="850" alt="My public repositories printed as a shell boot log, with my top languages drawn as bars">
+  </picture>
+</div>
