@@ -1,0 +1,64 @@
+# damien1141 — github.com/damien1141
+username: damien1141
+
+font: jetbrains-mono
+
+profile:
+  name: "damien"
+  tagline: "Essentialism > Minimalism"
+  philosophy: ""
+
+galaxy_arms:
+  - name: "Systems"
+    items:
+      - "C"
+      - "C++"
+      - "Rust"
+      - "C#"
+  - name: "Tooling"
+    items:
+      - "Go"
+      - "Shell"
+  - name: "AI & Learning"
+    items:
+      - "Python"
+  - name: "Interfaces"
+    items:
+      - "TypeScript"
+      - "Astro"
+      - "QML"
+      - "CSS"
+      - "Lua"
+      - "Sass"
+
+projects:
+  - repo: "damien1141/goatty"        # minimal CPU-framebuffer terminal emulator, C
+  - repo: "damien1141/delta"         # essentialist media webapp, Go
+  - repo: "damien1141/a1"            # personal agentic coding harness, Go
+  - repo: "damien1141/toffee"        # AI research for everyone, Python
+
+# Work that is not his, kept out of the galaxy: a font dump shipped by Huawei phones.
+exclude:
+  - "damien1141/huawei_emoji_ttf"
+
+theme:
+  dark: "essence"                    # transparent: one image reads on GitHub's light and dark themes
+  light: "essence"
+
+motion: true
+
+stats:
+  metrics:
+    - "commits"
+    - "stars"
+    - "prs"
+    - "issues"
+    - "repos"
+
+languages:
+  exclude:
+    - "HTML"
+    - "CSS"
+    - "Shell"
+    - "Makefile"
+  max_display: 8
