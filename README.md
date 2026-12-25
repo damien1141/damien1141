@@ -5,16 +5,12 @@
   </picture>
 </div>
 
-<br/>
-
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/generated/stats-card-mobile.svg">
     <img src="./assets/generated/stats-card.svg" width="850" alt="My contributions over the last year, week by week">
   </picture>
 </div>
-
-<br/>
 
 <div align="center">
   <picture>
@@ -23,16 +19,12 @@
   </picture>
 </div>
 
-<br/>
-
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/generated/projects-constellation-mobile.svg">
     <img src="./assets/generated/projects-constellation.svg" width="850" alt="Featured projects">
   </picture>
 </div>
-
-<br/>
 
 <div align="center">
   <picture>
